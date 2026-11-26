@@ -1,5 +1,8 @@
 # MoodlIA Analyzer Desktop
 
+> [!WARNING]
+> **Discontinued.** This project is no longer maintained and the repository is archived. It is replaced by [MoodlIA Analyzer](https://github.com/gafapa/moodlia-analyzer), a desktop app for Windows, macOS and Linux that connects to any Moodle site with or without the MoodlIA plugin and covers this project's analyses and more.
+
 Desktop application for analyzing Moodle course activity, student engagement, grade trends, and follow-up risk as part of the MoodlIA ecosystem.
 
 [Status](#status) · [Getting started](#getting-started) · [Usage](#usage) · [Development](#development) · [Security and privacy](#security-and-privacy) · [Documentation](#documentation) · [License](#license)
